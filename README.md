@@ -4,7 +4,7 @@
 [![rank](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8)
 [![reward](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8)
 
-A deterministic paper-trading momentum bot for the
+A deterministic paper-trading launch-sniper bot for the
 [make.fun bounty](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8)
 **"Pump.fun 6H Paper Bot Sprint: Free Entry, Top 3 Win"** — free entry, top 3 net PnL
 share $2.00 USDC.
@@ -32,7 +32,7 @@ See [STRATEGY.md](STRATEGY.md) for the full rules, including why the first
 ## Layout
 
 - `main.ts` — entrypoint the grader runs as `node /bot/main.ts`.
-- `strategy.ts` — the momentum strategy (all authored code).
+- `strategy.ts` — the sniper strategy (all authored code).
 - `vendor/makefun-bot.ts` — the kit's SDK shim, vendored byte for byte (excluded
   from authorship counts).
 
